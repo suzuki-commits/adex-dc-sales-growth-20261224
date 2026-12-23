@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>
+      株式会社アデックスデザインセンター
+      杉本様　売上を伸ばすご支援｜株式会社コミクス
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #221714;
+        --sub: #54504e;
+        --blue: #0068b6;
+        --deep: #0a3d66;
+        --pale: #eaf3fa;
+        --line: #ccd8e2;
+        --red: #fb4113;
+        --redtx: #c42c05;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: var(--ink);
+        font:
+          400 17px/1.85 "Noto Sans JP",
+          "Yu Gothic",
+          sans-serif;
+        font-feature-settings: "palt";
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif;
+        font-weight: 900;
+        line-height: 1.4;
+        margin: 0;
+        text-wrap: balance;
+        word-break: auto-phrase;
+      }
+      p {
+        margin: 0;
+      }
+      a {
+        color: var(--blue);
+      }
+      a:focus-visible,
+      input:focus-visible {
+        outline: 3px solid var(--red);
+        outline-offset: 3px;
+      }
+      .w {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 28px;
+      }
+      header {
+        background: var(--deep);
+        color: #fff;
+        padding: 48px 0 56px;
+      }
+      .to {
+        font-weight: 700;
+        font-size: 18px;
+      }
+      .to span {
+        font-weight: 400;
+        opacity: 0.85;
+        margin-left: 0.6em;
+      }
+      h1 {
+        font-size: clamp(32px, 4.7vw, 56px);
+        margin-top: 26px;
+      }
+      h1 span {
+        display: inline-block;
+      }
+      .lead {
+        margin-top: 20px;
+        font-size: 18px;
+        max-width: 42em;
+      }
+      .eq {
+        list-style: none;
+        margin: 40px 0 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 34px;
+      }
+      .eq li {
+        position: relative;
+        background: #fff;
+        color: var(--deep);
+        padding: 18px 18px 20px;
+      }
+      .eq li + li::before {
+        content: "×";
+        position: absolute;
+        left: -34px;
+        width: 34px;
+        text-align: center;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #fff;
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1;
+      }
+      .eq b {
+        display: block;
+        font:
+          900 21px/1.4 "Zen Kaku Gothic New",
+          sans-serif;
+        margin-top: 10px;
+      }
+      .eq span:not(.no) {
+        display: block;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--sub);
+        margin-top: 4px;
+      }
+      .no {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: var(--blue);
+        color: #fff;
+        display: inline-grid;
+        place-items: center;
+        font:
+          900 17px/1 "Zen Kaku Gothic New",
+          sans-serif;
+        flex: none;
+      }
+      section {
+        padding: 70px 0;
+      }
+      .tint {
+        background: var(--pale);
+      }
+      h2 {
+        font-size: clamp(25px, 3vw, 35px);
+      }
+      .intro {
+        margin-top: 14px;
+        max-width: 45em;
+      }
+      h3 {
+        font-size: 21px;
+      }
+      .note {
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--sub);
+        margin-top: 16px;
+      }
+      .calc {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 48px;
+        align-items: center;
+        margin-top: 30px;
+      }
+      .calc label {
+        display: grid;
+        grid-template-columns: 32px 11em 1fr 4em;
+        gap: 14px;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--line);
+        font-weight: 700;
+      }
+      .calc input {
+        width: 100%;
+        accent-color: var(--blue);
+        height: 28px;
+        margin: 0;
+      }
+      .calc output {
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+      .res {
+        background: var(--deep);
+        color: #fff;
+        padding: 28px;
+        text-align: center;
+      }
+      .res b {
+        display: block;
+        font:
+          900 clamp(54px, 7vw, 82px)/1.15 "Zen Kaku Gothic New",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      .res b small {
+        font-size: 0.4em;
+        margin-left: 0.1em;
+      }
+      .nums {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border-top: 2px solid var(--ink);
+        margin-top: 30px;
+      }
+      .nums div {
+        padding: 18px 18px 4px 0;
+      }
+      .nums div + div {
+        padding-left: 18px;
+        border-left: 1px solid var(--line);
+      }
+      .nums b {
+        display: block;
+        font:
+          900 clamp(28px, 3.4vw, 40px)/1.25 "Zen Kaku Gothic New",
+          sans-serif;
+        color: var(--blue);
+        white-space: nowrap;
+      }
+      .nums b small {
+        font-size: 0.5em;
+        margin-left: 0.15em;
+      }
+      .nums span {
+        font-size: 16px;
+        line-height: 1.65;
+        display: block;
+      }
+      .scroll {
+        overflow-x: auto;
+        margin-top: 28px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 16px 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      thead th {
+        background: var(--deep);
+        color: #fff;
+        font-weight: 700;
+      }
+      tbody th {
+        font-weight: 700;
+      }
+      .issue tbody th {
+        width: 10.5em;
+      }
+      .issue tbody th .no {
+        margin-bottom: 8px;
+      }
+      .issue td {
+        width: 28%;
+      }
+      .issue td:nth-child(3) {
+        background: #fff3ee;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 14px;
+        line-height: 1.5;
+        font-weight: 700;
+        color: var(--redtx);
+        border: 1px solid var(--redtx);
+        padding: 0 7px;
+        margin-left: 8px;
+        background: #fff;
+        vertical-align: 1px;
+      }
+      .bars {
+        margin: 30px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .bars li {
+        display: grid;
+        grid-template-columns: 13.5em 1fr 5em 20em;
+        gap: 16px;
+        align-items: center;
+        padding: 11px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .bars i {
+        display: block;
+        height: 20px;
+        background: var(--blue);
+      }
+      .bars b {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .bars em {
+        font-style: normal;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .first {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        margin-top: 22px;
+      }
+      .first div {
+        border-top: 4px solid var(--blue);
+        padding-top: 14px;
+      }
+      .first p {
+        font-size: 16px;
+        margin-top: 6px;
+      }
+      .do {
+        border-top: 2px solid var(--ink);
+        padding: 26px 0 30px;
+        display: grid;
+        grid-template-columns: 15em 1fr;
+        gap: 36px;
+      }
+      .dos {
+        margin-top: 32px;
+      }
+      .do .hd {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+      }
+      .do ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 34px;
+      }
+      .do li b {
+        display: block;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .do li {
+        font-size: 16px;
+        line-height: 1.8;
+      }
+      .fact {
+        grid-column: 2;
+        background: #fff;
+        border-left: 6px solid var(--blue);
+        padding: 12px 18px;
+        font-size: 16px;
+        margin-top: -14px;
+      }
+      .price {
+        white-space: nowrap;
+        font-weight: 700;
+        color: var(--blue);
+      }
+      .plan tbody th {
+        white-space: nowrap;
+      }
+      .plan .grp th {
+        background: var(--pale);
+        color: var(--deep);
+        white-space: normal;
+      }
+      .plan .pick {
+        background: #fff3ee;
+      }
+      .plan .pick th small {
+        display: block;
+        color: var(--redtx);
+        font-size: 15px;
+      }
+      .nw {
+        white-space: nowrap;
+      }
+      .rec {
+        border-left: 6px solid var(--red);
+        padding: 4px 0 4px 22px;
+        margin-top: 34px;
+        max-width: 47em;
+      }
+      .rec p {
+        margin-top: 8px;
+      }
+      .pay {
+        margin-top: 18px;
+        max-width: 760px;
+      }
+      .pay td,
+      .pay thead th + th {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .sub {
+        margin-top: 48px;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        margin: 30px 0 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+      }
+      .steps li {
+        border-top: 4px solid var(--blue);
+        padding-top: 14px;
+      }
+      .steps span {
+        color: var(--blue);
+        font-weight: 700;
+      }
+      .steps p {
+        font-size: 16px;
+        margin-top: 6px;
+      }
+      .ask {
+        margin: 26px 0 0;
+        padding: 0 0 0 1.4em;
+        max-width: 50em;
+      }
+      .ask li {
+        padding: 8px 0 8px 6px;
+      }
+      .ask li::marker {
+        font-weight: 700;
+        color: var(--blue);
+      }
+      footer {
+        background: var(--deep);
+        color: #fff;
+        padding: 50px 0;
+      }
+      footer a {
+        color: #fff;
+      }
+      .btn {
+        display: inline-block;
+        background: #fff;
+        color: var(--deep);
+        font-weight: 700;
+        padding: 13px 24px;
+        text-decoration: none;
+        margin: 20px 0 26px;
+      }
+      .src {
+        font-size: 15px;
+        line-height: 1.8;
+        color: var(--sub);
+        padding-top: 42px;
+        padding-bottom: 42px;
+      }
+      .src ul {
+        margin: 10px 0 0;
+        padding-left: 1.3em;
+      }
+      .src a {
+        overflow-wrap: anywhere;
+      }
+      @media screen and (max-width: 860px) {
+        .w {
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+        section {
+          padding: 52px 0;
+        }
+        .eq {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        .eq li {
+          display: grid;
+          grid-template-columns: 32px 1fr;
+          gap: 0 14px;
+          padding: 14px 16px;
+        }
+        .eq li + li::before {
+          left: 0;
+          width: 100%;
+          top: -15px;
+        }
+        .eq b {
+          margin-top: 0;
+        }
+        .eq span:last-child {
+          grid-column: 2;
+        }
+        .calc {
+          grid-template-columns: 1fr;
+          gap: 26px;
+        }
+        .calc label {
+          grid-template-columns: 32px 1fr 4em;
+          gap: 6px 12px;
+        }
+        .calc input {
+          grid-column: 1/-1;
+          grid-row: 2;
+        }
+        .nums {
+          grid-template-columns: 1fr 1fr;
+        }
+        .nums div {
+          padding: 16px 12px 8px 0;
+        }
+        .nums div + div {
+          padding-left: 0;
+          border-left: 0;
+        }
+        .nums div:nth-child(even) {
+          padding-left: 14px;
+          border-left: 1px solid var(--line);
+        }
+        .bars li {
+          grid-template-columns: 1fr auto;
+          gap: 4px 12px;
+        }
+        .bars i {
+          grid-column: 1/-1;
+          grid-row: 2;
+          height: 14px;
+        }
+        .bars em {
+          grid-column: 1/-1;
+        }
+        .first,
+        .steps,
+        .do,
+        .do ul {
+          grid-template-columns: 1fr;
+        }
+        .do {
+          gap: 18px;
+        }
+        .fact {
+          grid-column: 1;
+          margin-top: 0;
+        }
+        .cards,
+        .cards tbody,
+        .cards tr,
+        .cards tbody th,
+        .cards td {
+          display: block;
+          width: auto;
+        }
+        .cards thead {
+          display: none;
+        }
+        .cards tr {
+          border: 1px solid var(--line);
+          padding: 16px;
+          margin-bottom: 14px;
+        }
+        .cards tbody th,
+        .cards td {
+          border: 0;
+          padding: 0;
+        }
+        .cards tbody th {
+          font-size: 19px;
+        }
+        .cards td {
+          margin-top: 8px;
+        }
+        .cards td[data-l]::before {
+          content: attr(data-l);
+          display: block;
+          font-weight: 700;
+          color: var(--deep);
+          font-size: 15px;
+        }
+        .issue td:nth-child(3) {
+          padding: 10px 12px;
+        }
+        .plan .grp {
+          padding: 10px 16px;
+          background: var(--pale);
+        }
+        .pay th,
+        .pay td {
+          padding: 12px 8px;
+          font-size: 15px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        @page { 
+          size: A4 landscape;
+          margin: 9mm;
+        }
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        body {
+          font-size: 14px;
+        }
+        section {
+          padding: 26px 0;
+        }
+        .do,
+        .eq,
+        .calc,
+        .nums,
+        .first,
+        .steps,
+        .rec,
+        tr,
+        .bars li,
+        .ask li,
+        .pay {
+          break-inside: avoid;
+        }
+        h2,
+        h3 {
+          break-after: avoid;
+        }
+        .scroll {
+          overflow: visible;
+        }
+      }
+      .pl { display: block; color: var(--blue); font-weight: 700; font-size: 15px; margin-top: 2px; }
+      .ib { display: inline-block; }
+      .nm { white-space: nowrap; }
+      .mini { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--blue); color: #fff; font-size: 14px; line-height: 1; margin-right: 6px; }
+      @media screen and (max-width: 860px) { .to span { display: block; margin-left: 0; } }
+      @media print { body { zoom: 0.86; } header { padding: 34px 0 40px; } .src { padding-top: 24px; } .src strong, .intro { break-after: avoid; } .intro, .note { break-inside: avoid; } .src { padding-bottom: 0; } footer { padding: 26px 0; } .ask li { padding: 4px 0 4px 6px; } .src ul { margin-top: 4px; } }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="w">
+        <p class="to">
+          株式会社アデックスデザインセンター 杉本様<span
+            >2026年12月24日　株式会社コミクス</span
+          >
+        </p>
+        <h1>
+          <span>5つの制作力を、</span><span>新しい取引と、</span
+          ><span>続く取引に。</span>
+        </h1>
+        <p class="lead">
+          グラフィック、WEB、動画、イベント、事務局。すべてを一社で引き受けられる貴社の力を、まだ貴社を知らない決裁者に届け、1件の仕事を次の仕事へつなげる。売上を伸ばすために当社ができることを、4つの数字に分けてまとめました。
+        </p>
+        <ol class="eq" aria-label="売上は4つの数字の掛け算">
+          <li>
+            <span class="no" style="color: #fff; margin: 0">1</span
+            ><b>新しい相談の数</b><span>貴社に声をかける会社を増やす</span>
+          </li>
+          <li>
+            <span class="no" style="color: #fff; margin: 0">2</span><b>受注率</b
+            ><span>相談や提案を受注につなげる</span>
+          </li>
+          <li>
+            <span class="no" style="color: #fff; margin: 0">3</span
+            ><b>1件の金額</b><span>単品の依頼を企画全体へ広げる</span>
+          </li>
+          <li>
+            <span class="no" style="color: #fff; margin: 0">4</span
+            ><b>発注の回数</b><span>同じお客様から続けて頼まれる</span>
+          </li>
+        </ol>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="w">
+          <h2><span class="ib">4つを1割ずつ伸ばすと、</span><span class="ib">新しいお客様からの売上は約1.46倍</span></h2>
+          <p class="intro">
+            1つの数字だけを1.5倍近くにするのは大変です。4つを少しずつ伸ばせば、掛け算で効いてきます。つまみを動かすと、組み合わせを試せます。
+          </p>
+          <div class="calc">
+            <div>
+              <label
+                ><span class="no">1</span>新しい相談の数<input
+                  type="range"
+                  min="0"
+                  max="50"
+                  step="5"
+                  value="10"
+                /><output>+10%</output></label
+              >
+              <label
+                ><span class="no">2</span>受注率<input
+                  type="range"
+                  min="0"
+                  max="50"
+                  step="5"
+                  value="10"
+                /><output>+10%</output></label
+              >
+              <label
+                ><span class="no">3</span>1件の金額<input
+                  type="range"
+                  min="0"
+                  max="50"
+                  step="5"
+                  value="10"
+                /><output>+10%</output></label
+              >
+              <label
+                ><span class="no">4</span>発注の回数<input
+                  type="range"
+                  min="0"
+                  max="50"
+                  step="5"
+                  value="10"
+                /><output>+10%</output></label
+              >
+            </div>
+            <div class="res" aria-live="polite">
+              新しいお客様からの売上<b
+                ><span id="mul">1.46</span><small>倍</small></b
+              >
+            </div>
+          </div>
+          <p class="note">
+            伸び率は仮定です。いまのお客様からの売上は含みません。掛け算の仕組みを示す計算であり、貴社の売上の予測や、成果の保証ではありません。
+          </p>
+        </div>
+      </section>
+
+      <section class="tint">
+        <div class="w">
+          <h2><span class="ib">公開情報から見えた、</span><span class="ib">貴社の強み</span></h2>
+          <p class="intro">
+            営業の材料は、すでに十分お持ちです。分野の広さ、受賞歴、個人情報を預かれる体制、そして続いている仕事があります。
+          </p>
+          <div class="nums">
+            <div>
+              <b>48<small>作品</small></b
+              ><span
+                >実績ページに掲載。グラフィック15、WEB19、動画13、イベント10、事務局6（重複あり）</span
+              >
+            </div>
+            <div>
+              <b>21<small>の受賞</small></b
+              ><span
+                >2005年から2025年まで。直近は第74回 日経広告賞
+                インダストリアル部門 優秀賞</span
+              >
+            </div>
+            <div>
+              <b>2005<small>年</small></b
+              ><span
+                >プライバシーマークを取得。登録者の受付や会員管理まで引き受けられる</span
+              >
+            </div>
+            <div>
+              <b>3<small>年続けて掲載</small></b
+              ><span
+                >「kintone
+                hive」の運営。2020年、2021年、2022年の開催を紹介</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2>4つの数字ごとの、課題の仮説</h2>
+          <p class="intro">
+            貴社サイトで確認できたことをもとに、伸びしろを考えました。「課題の仮説」は当社の推定です。違うところは、当日ぜひ直してください。
+          </p>
+          <div class="scroll">
+            <table class="issue cards">
+              <thead>
+                <tr>
+                  <th>数字</th>
+                  <th>確認できたこと</th>
+                  <th>課題の仮説<span class="tag">推定</span></th>
+                  <th>打つ手</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th><span class="no">1</span><br />新しい相談の数</th>
+                  <td data-l="確認できたこと">
+                    大手企業から自治体、大学まで、幅広いお客様の実績がある。日本経済広告社と同じグループに属している。
+                  </td>
+                  <td data-l="課題の仮説（推定）">
+                    既存のつながりの外にいる経営者には、貴社の力がまだ十分に届いていないかもしれない。直接会う機会を足せば、入口が増える。
+                  </td>
+                  <td data-l="打つ手">
+                    経営者会食と、決裁者への個別のご紹介で、直接の相談をつくる。
+                  </td>
+                </tr>
+                <tr>
+                  <th><span class="no">2</span><br />受注率</th>
+                  <td data-l="確認できたこと">
+                    48作品と21の受賞がある。「配信軍師」では、担当者が準備や演出の工夫を詳しく語っている。
+                  </td>
+                  <td data-l="課題の仮説（推定）">
+                    相手の業種に近い実績を、課題、提案、結果の順ですぐ見せられると、比べられたときに選ばれやすい。
+                  </td>
+                  <td data-l="打つ手">
+                    生成AIで実績を探しやすくし、相手ごとの提案のたたき台を早く作る。
+                  </td>
+                </tr>
+                <tr>
+                  <th><span class="no">3</span><br />1件の金額</th>
+                  <td data-l="確認できたこと">
+                    ホテルの開業では、動画、WEBバナー、新聞、屋外広告、ノベルティ、投稿キャンペーンまで手がけた。一方、48作品のうち39作品は1つの分野で掲載されている。
+                  </td>
+                  <td data-l="課題の仮説（推定）">
+                    単品で始まった依頼に、ほかの分野を組み合わせて提案できる余地がある。
+                  </td>
+                  <td data-l="打つ手">
+                    採用、周年、新商品など、目的ごとの組み合わせ企画を用意する。
+                  </td>
+                </tr>
+                <tr>
+                  <th><span class="no">4</span><br />発注の回数</th>
+                  <td data-l="確認できたこと">
+                    毎年開かれる表彰式やユーザーイベント、2017年から続く事務局の仕事がある。同じお客様の作品が複数ある会社もある。
+                  </td>
+                  <td data-l="課題の仮説（推定）">
+                    終わった仕事の報告を次の企画の提案に変えると、翌年や別部署の仕事につなげやすい。
+                  </td>
+                  <td data-l="打つ手">
+                    お客様ごとの年間行事と保留案件を一覧にし、毎月、先に提案する。
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="tint">
+        <div class="w">
+          <h2><span class="ib">貴社の5分野が役に立つ、</span><span class="ib">決裁者の悩み</span></h2>
+          <p class="intro">
+            当社の決裁者データベースから、貴社の仕事が解決策になりうる悩みを抜き出しました。あわせて、そのままお見せできる貴社の実績を載せました。
+          </p>
+          <ul class="bars">
+            <li>
+              <span>ブランドを強化したい</span><i style="width: 100%"></i
+              ><b>2,526人</b><em>総合商社の企業広告、企業ブランディング動画</em>
+            </li>
+            <li>
+              <span>顧客満足を高めたい</span><i style="width: 75%"></i
+              ><b>1,894人</b><em>kintone hive などのユーザーイベント</em>
+            </li>
+            <li>
+              <span>Webの集客効率を高めたい</span><i style="width: 70.7%"></i
+              ><b>1,785人</b><em>飲料の商品LP、証券会社のサービス紹介サイト</em>
+            </li>
+            <li>
+              <span>採用を強化したい</span><i style="width: 51.3%"></i
+              ><b>1,295人</b><em>新卒採用サイト、バス運転士の採用ムービー</em>
+            </li>
+            <li>
+              <span>動画を活用したい</span><i style="width: 38.8%"></i
+              ><b>980人</b><em>コーヒー会社のSDGs動画、WebCM</em>
+            </li>
+            <li>
+              <span>通販の集客・LTVを高めたい</span><i style="width: 38.1%"></i
+              ><b>962人</b><em>銀座の老舗の法人向け・一般向けECサイト</em>
+            </li>
+            <li>
+              <span>実店舗の集客効率を高めたい</span><i style="width: 24.3%"></i
+              ><b>615人</b><em>食品のPOPとキッチンカーのデザイン</em>
+            </li>
+          </ul>
+          <p class="note">
+            出典: コミクス保有
+            決裁者DX課題データベース（2026年11月16日）。同じ方が複数の悩みに含まれる場合があるため、合計はしていません。人数は悩みをお持ちの方の数で、制作会社を探している方の数ではありません。実績との対応は当社の見立てです。
+          </p>
+
+          <h3 class="sub">最初に会いにいく相手（案）</h3>
+          <div class="first">
+            <div>
+              <h3>採用に力を入れる会社の経営者</h3>
+              <p>
+                採用サイト、採用ムービー、採用イベントの運営をまとめて提案できます。当社の経営者会食では、採用・人材育成をテーマにした回を2027年1〜5月に12回予定しています。直近は1月14日と21日です。
+              </p>
+            </div>
+            <div>
+              <h3>周年や全社イベントを控えた会社の経営者</h3>
+              <p>
+                会場、映像、配信、受付事務局まで一社で済むことが、そのまま選ぶ理由になります。翌年の仕事にもつながります。
+              </p>
+            </div>
+            <div>
+              <h3>新商品を出すメーカーの経営者</h3>
+              <p>
+                広告、特設サイト、動画、店頭イベント、キャンペーンの事務局まで、5分野を1つの企画にできます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2>コミクスが提供できること</h2>
+          <p class="intro">
+            当社は、経営者どうしの出会いをつくる営業支援と、生成AIの活用支援の両方を手がけています。実績は営業支援148社、生成AI活用支援321社です（2026年11月末現在）。青い文字は、その支援を行うプランです。
+          </p>
+          <div class="dos">
+            <div class="do">
+              <div class="hd">
+                <span class="no">1</span>
+                <h3>新しい相談を増やす</h3>
+              </div>
+              <ul>
+                <li>
+                  <b>経営者会食</b
+                  >月10回、渋谷を中心に開催。1回10〜15名の少人数で、鈴木が参加者を一人ずつ紹介します。約50名が集まる朝の会も年4回あります。<span class="pl">営業支援の全プラン</span>
+                </li>
+                <li>
+                  <b>決裁者への個別のご紹介</b
+                  >会いたい相手の条件を一緒に決め、紹介文を当社が作ります。対象企業への個別DMも行います（不定期）。<span class="pl">bondプレミアム</span>
+                </li>
+                <li>
+                  <b>Facebookでのご紹介</b
+                  >鈴木のFacebookで、約1.5万人に貴社の仕事を紹介します。作品がある会社は、投稿と相性がよいと考えています。<span class="pl">クラブβ、営業顧問</span>
+                </li>
+                <li>
+                  <b>記事とAI検索への対応</b
+                  >制作の裏側や企画の考え方を記事にし、検索や生成AIの回答で見つけてもらう準備をします。<span class="pl">AI営業推進室</span>
+                </li>
+              </ul>
+              <p class="fact">
+                当社の実測:
+                2か月で215記事を公開し、記事経由のお問い合わせは84件（2026年8〜9月）
+              </p>
+            </div>
+            <div class="do">
+              <div class="hd">
+                <span class="no">2</span>
+                <h3>受注率を上げる</h3>
+              </div>
+              <ul>
+                <li>
+                  <b>提案の準備を早くする</b
+                  >相手の会社の調査、課題の整理、企画書のたたき台までをAIで用意します。考える時間を、企画とデザインに回せます。<span class="pl">生成AI活用支援パック</span>
+                </li>
+                <li>
+                  <b>実績をすぐ出せるようにする</b
+                  >業種、目的、予算感、分野で過去の仕事を探せる形に整えます。最初の打ち合わせで近い例を見せられます。<span class="pl">生成AI活用支援パック</span>
+                </li>
+                <li>
+                  <b>商談を振り返る</b
+                  >商談の記録から、質問や提案の仕方、次の一手を見直します。決まった理由も、決まらなかった理由も残ります。<span class="pl">AI営業推進室</span>
+                </li>
+                <li>
+                  <b>作品の権利と情報を守る</b
+                  >AIに入れてよい情報の線引きと、人が確認する手順を先に決めます。制作そのものをAIに置き換える提案ではありません。<span class="pl">生成AI活用支援の全プラン</span>
+                </li>
+              </ul>
+              <p class="fact">
+                当社の実測:
+                1か月で提案・診断資料165本（67社分）を作成。送付37、商談26、受注20（2026年7月18日〜8月18日）
+              </p>
+            </div>
+            <div class="do">
+              <div class="hd">
+                <span class="no">3</span>
+                <h3>1件の金額を上げる</h3>
+              </div>
+              <ul>
+                <li>
+                  <b>目的別の組み合わせ企画をつくる</b
+                  >「採用」「周年」「新商品」のように、お客様の目的を入口にした企画を、経営相談の場で一緒に考えます。<span class="pl">営業顧問、bondプレミアム</span>
+                </li>
+                <li>
+                  <b>「配信軍師」の次の売り方を考える</b
+                  >当社は直近3年で、リアルとオンラインを合わせた展示会を12回開き、累計21,139人が参加しました。主催者として集客に取り組んだ経験をお話しできます。<span class="pl">営業顧問、bondプレミアム</span>
+                </li>
+              </ul>
+            </div>
+            <div class="do">
+              <div class="hd">
+                <span class="no">4</span>
+                <h3>発注の回数を増やす</h3>
+              </div>
+              <ul>
+                <li>
+                  <b>次の提案を先に出す</b
+                  >お客様ごとの周年、決算、採用、新商品の時期を一覧にし、AIが提案の下書きを用意します。送る前に、必ず担当の方が確認します。<span class="pl">生成AI活用支援パック</span>
+                </li>
+                <li>
+                  <b>保留案件に声をかけ直す</b
+                  >止まった理由と、その後の変化を毎月整理し、貴社の担当の方が連絡しやすいよう、伝える内容まで用意します。<span class="pl">AI営業推進室</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tint">
+        <div class="w">
+          <h2>プランと費用</h2>
+          <p class="intro">
+            出会いを増やす営業支援と、提案と再提案を強くする生成AI活用支援があります。どちらか一方からでも始められます。費用はすべて税別です。
+          </p>
+          <div class="scroll">
+            <table class="plan cards" style="background: #fff">
+              <thead>
+                <tr>
+                  <th>プラン</th>
+                  <th>費用</th>
+                  <th>主な内容</th>
+                  <th>伸ばす数字</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="grp">
+                  <th colspan="4">営業支援（新しい相談を増やす）</th>
+                </tr>
+                <tr>
+                  <th>AI経営者クラブβ</th>
+                  <td class="price">月5万円</td>
+                  <td>
+                    経営者会食 月1回、朝の会
+                    3か月に1回、Facebookでのご紹介、AI専門家との60分相談 月1回
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">1</b>相談の数</td>
+                </tr>
+                <tr class="pick">
+                  <th>鈴木顧問light<small>当社のおすすめ</small></th>
+                  <td class="price">月15万円<br />（年間一括 120万円）</td>
+                  <td>
+                    経営者会食
+                    月2回まで優先参加、鈴木との経営相談、専用グループでの随時相談
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">1</b>相談の数</td>
+                </tr>
+                <tr>
+                  <th>営業顧問</th>
+                  <td class="price">月30万円</td>
+                  <td>
+                    経営者会食 月3回まで、鈴木との経営相談 月2回、Facebook投稿
+                    毎月1回、決裁者のご紹介
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">1</b>相談の数<br /><b class="mini">3</b>1件の金額</td>
+                </tr>
+                <tr>
+                  <th>bondプレミアム</th>
+                  <td class="price">年600万円</td>
+                  <td>
+                    条件に合う決裁者へのご紹介（商談件数の目標を設定）、個別DM、経営者会食 月3回までと会食後の商談フォロー、経営戦略ミーティング（最初の3か月は隔週）、代表者どうしのFacebookでの相互紹介（友達2,000名以上が目安）
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">1</b>相談の数<br /><b class="mini">2</b>受注率<br /><b class="mini">3</b>1件の金額</td>
+                </tr>
+                <tr class="grp">
+                  <th colspan="4">生成AI活用支援（提案と再提案を強くする）</th>
+                </tr>
+                <tr>
+                  <th>生成AI活用支援パック<br />ベーシック</th>
+                  <td class="price">月20万円<br />（6か月 120万円）</td>
+                  <td>
+                    営業の業務の棚卸し、活用のレクチャー、自動化のご支援。4名さままで、当社の稼働は月10時間まで
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">2</b>受注率<br /><b class="mini">4</b>発注の回数</td>
+                </tr>
+                <tr>
+                  <th>生成AI活用顧問</th>
+                  <td class="price">月20万円×12か月<br />（一括 220万円）</td>
+                  <td>
+                    杉本様ご本人に、代表の鈴木とCIOの橋本が伴走。月2回・各30分の相談と、チャットでの随時相談
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">2</b>受注率</td>
+                </tr>
+                <tr>
+                  <th>AI営業推進室</th>
+                  <td class="price">月100万円<br />（年 1,200万円）</td>
+                  <td>
+                    記事、プレスリリース、AI検索対策、決裁者のご紹介、営業研修、月2回の商談分析、再商談リスト、毎月の経営会議までを12か月続ける。営業担当者3〜10名、1件の粗利100万円以上が目安
+                  </td>
+                  <td class="nm" data-l="伸ばす数字"><b class="mini">1</b>相談の数<br /><b class="mini">2</b>受注率<br /><b class="mini">3</b>1件の金額<br /><b class="mini">4</b>発注の回数</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="rec">
+            <h3>当社のおすすめは、鈴木顧問light</h3>
+            <p>まず会食に一度お試しでご参加いただき、どんな経営者が集まるかを確かめてください。続けるなら、月2回まで会食に優先参加でき、鈴木にいつでも相談できる<strong>鈴木顧問light</strong>が始めやすいと考えます。</p>
+            <p>会いたい相手の条件がはっきりして、個別の紹介まで必要になったら<strong>bondプレミアム</strong>へ。提案の準備が追いつかなくなったら<strong>生成AI活用支援パック</strong>を足します。最初から全部を始める必要はありません。</p>
+          </div>
+
+          <h3 class="sub"><span class="ib">何件の受注で、</span><span class="ib">費用と同じ粗利になるか</span></h3>
+          <table class="pay" style="background: #fff">
+            <thead>
+              <tr>
+                <th>年間の費用</th>
+                <th><span class="ib">1件の</span><span class="ib">粗利</span><br /><span class="nw">50万円</span></th>
+                <th><span class="ib">1件の</span><span class="ib">粗利</span><br /><span class="nw">100万円</span></th>
+                <th><span class="ib">1件の</span><span class="ib">粗利</span><br /><span class="nw">200万円</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span class="nw">AI経営者クラブβ</span> <span class="nw">60万円</span></th>
+                <td>2件</td>
+                <td>1件</td>
+                <td>1件</td>
+              </tr>
+              <tr>
+                <th><span class="nw">鈴木顧問light</span> <span class="nw">180万円</span></th>
+                <td>4件</td>
+                <td>2件</td>
+                <td>1件</td>
+              </tr>
+              <tr>
+                <th><span class="nw">営業顧問</span> <span class="nw">360万円</span></th>
+                <td>8件</td>
+                <td>4件</td>
+                <td>2件</td>
+              </tr>
+              <tr>
+                <th><span class="nw">bondプレミアム</span> <span class="nw">600万円</span></th>
+                <td>12件</td>
+                <td>6件</td>
+                <td>3件</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">
+            年間の費用を1件の粗利で割り、端数を切り上げた計算です。鈴木顧問lightは月払いの額で計算しました。粗利は仮の額で、貴社の数字ではありません。bondプレミアムの新規のお受けは、毎月先着3社です。いずれのプランも、ご紹介、商談、受注、売上、検索での掲載を保証するものではありません。
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2>最初の90日の進め方</h2>
+          <ol class="steps">
+            <li>
+              <span>開始時</span>
+              <h3>いまの数字を測る</h3>
+              <p>
+                相談の数、受注率、1件の金額、発注の回数を出し、会う相手を決めます。
+              </p>
+            </li>
+            <li>
+              <span>30日まで</span>
+              <h3>会い始める</h3>
+              <p>
+                テーマの合う会食に参加し、貴社の紹介のしかたを整えます。
+              </p>
+            </li>
+            <li>
+              <span>60日まで</span>
+              <h3>提案の型をつくる</h3>
+              <p>
+                組み合わせ企画を1つ決め、近い実績を添えて実際の商談で使います。
+              </p>
+            </li>
+            <li>
+              <span>90日まで</span>
+              <h3>続ける手を絞る</h3>
+              <p>開始時と同じ数字で比べ、伸びた手に力を集めます。</p>
+            </li>
+          </ol>
+          <h2 class="sub" style="margin-top: 64px">杉本様に伺いたいこと</h2>
+          <ol class="ask">
+            <li>
+              売上のうち、グループ会社や代理店を通す仕事と、直接のお取引は、およそ何対何ですか。
+            </li>
+            <li>
+              5つの分野のうち、これから一番伸ばしたいのはどれですか。利益が残りやすいのはどれですか。
+            </li>
+            <li>
+              新しいお客様は、いまどこから来ることが多いですか。営業を担当される方は何名ですか。
+            </li>
+            <li>1件の受注で残る粗利は、およそいくらですか。</li>
+            <li>
+              提案したまま止まっている案件や、しばらくご発注のないお客様は、どのくらいありますか。
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w">
+        <h2><span class="ib">まずは一度、</span><span class="ib">会食の席へお越しください。</span></h2>
+        <p style="margin-top:12px">会食の日程とテーマは、面談でご案内します。</p>
+        <a class="btn" href="https://comix.eeasy.jp/suzuki/online"
+          >次の30分オンライン面談を予約する</a
+        >
+        <p>
+          鈴木章裕　株式会社コミクス 代表取締役<br /><a
+            href="https://www.comix.co.jp/"
+            >https://www.comix.co.jp/</a
+          >
+        </p>
+      </div>
+    </footer>
+    <div class="w src">
+      <strong>出典と注記</strong>
+      <ul>
+        <li>
+          貴社に関する記載: 株式会社アデックスデザインセンター公式サイトの
+          <a href="https://www.adex-dc.co.jp/">トップ</a>、<a
+            href="https://www.adex-dc.co.jp/about/index.html"
+            >ABOUT</a
+          >、<a href="https://www.adex-dc.co.jp/works/index.html">WORKS</a>、<a
+            href="https://www.adex-dc.co.jp/lp/"
+            >配信軍師</a
+          >（2026年12月23日に確認）。作品数と受賞数は、掲載されているものを当社で数えました。分野はWORKSの分類によります。
+        </li>
+        <li>
+          「課題の仮説」「最初に会いにいく相手」「組み合わせ企画」は、公開情報をもとにした当社の推定と提案です。
+        </li>
+        <li>
+          当社に関する記載: 「AI経営者クラブβ
+          紹介資料」（2026年12月18日）、「bondプレミアム詳細」「顧問制度資料」（2026年11月17日）、「鈴木顧問light
+          ご提案資料」（2026年8月20日）、「株式会社コミクス
+          AI支援メニュー一覧」（2026年12月10日）。会食の1回あたりの人数は2026年5月末時点の実績です。会食の日程とテーマは変更になる場合があります。
+        </li>
+        <li>
+          当社の実測は自社での記録です。同じ結果を保証するものではありません。
+        </li>
+      </ul>
+    </div>
+    <script>
+      (function () {
+        var r = [].slice.call(document.querySelectorAll(".calc input")),
+          m = document.getElementById("mul");
+        function u() {
+          var p = 1;
+          r.forEach(function (i) {
+            p *= (100 + +i.value) / 100;
+            i.nextElementSibling.textContent = "+" + i.value + "%";
+          });
+          m.textContent = (Math.round(p * 100) / 100).toFixed(2);
+        }
+        r.forEach(function (i) {
+          i.addEventListener("input", u);
+        });
+        u();
+      })();
+    </script>
+  </body>
+</html>
